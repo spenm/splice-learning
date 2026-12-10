@@ -1,0 +1,16 @@
+# Made-up practice data. Each row is a gene whose RNA gets cut differently
+# in tumour tissue than in healthy tissue.
+#
+# normalPsi / tumorPsi = how often the piece is kept, 0.0 to 1.0
+# recurrence           = fraction of patients showing it
+# motif                = the RNA letters at the cut site
+# lookAlikes           = how many similar motifs exist elsewhere in the genome
+gene,eventType,normalPsi,tumorPsi,recurrence,motif,lookAlikes
+MYB,POISON_EXON,0.62,0.08,0.71,GGUAAGUAUCC,340
+FOXM1,POISON_EXON,0.55,0.11,0.66,GGUAAGUGUCC,410
+MDM4,EXON_SKIPPING,0.18,0.74,0.58,AGGUAAGUACG,780
+EGFR,EXON_SKIPPING,0.09,0.63,0.54,AGGUAAGUGCA,870
+BCL2L1,ALT_5SS,0.35,0.81,0.64,CAGGUAAGCUG,2100
+STAT3,ALT_3SS,0.47,0.52,0.12,UUUUCCAGGUA,5600
+SMN2,EXON_SKIPPING,0.22,0.19,0.08,AGGUAAGUCUG,640
+HTT,INTRON_RETENTION,0.05,0.41,0.33,CUGCUGCUGCU,15400
